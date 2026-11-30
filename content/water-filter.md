@@ -52,7 +52,7 @@ keywordAlt: [カートリッジ]
 |------|------|------|------|------|------|
 | [ブリタ リクエリ 本体＋カートリッジ付](https://hb.afl.rakuten.co.jp/hgc/g00tbsum.p2w40a5a.g00tbsum.p2w4155f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrita%2Fliquelli-2c%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbrita%2Fi%2F10000051%2F&rafcid=wsc_i_is_eba6f22c-fbb8-45a0-b880-b4616efeee39) | 4,191円 | ポット本体＋カートリッジ1個 | 本体セット | ポット型 | まず試したい人 |
 | [クリンスイ CB073W-WT 本体＋カートリッジ2個](https://hb.afl.rakuten.co.jp/hgc/g00pvfxm.p2w40d2c.g00pvfxm.p2w417c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcleansui%2Fproduct_wakeari45%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcleansui%2Fi%2F10000271%2F&rafcid=wsc_i_is_eba6f22c-fbb8-45a0-b880-b4616efeee39) | 3,630円 | 本体＋カートリッジ2個 | 本体セット | 蛇口直結型 | 蛇口直結を始めたい人 |
-| [ブリタ マクストラプロ 8個セット（公式）](https://hb.afl.rakuten.co.jp/hgc/g00tbsum.p2w40a5a.g00tbsum.p2w4155f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrita%2Fmaxtraplus-8%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbrita%2Fi%2F10000161%2F&rafcid=wsc_i_is_eba6f22c-fbb8-45a0-b880-b4616efeee39) | 8,630円 | 8個セット | 約1,079円 | ポット型用 | ブリタをまとめ買いしたい人 |
+| [ブリタ マクストラプロ 8個セット（公式・訳アリ）](https://hb.afl.rakuten.co.jp/hgc/g00tbsum.p2w40a5a.g00tbsum.p2w4155f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrita%2Fmaxtraplus-8%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbrita%2Fi%2F10000161%2F&rafcid=wsc_i_is_eba6f22c-fbb8-45a0-b880-b4616efeee39) | 8,630円 | 8個セット | 約1,079円 | ポット型用 | ブリタをまとめ買いしたい人 |
 | [クリンスイ CBC03 4個セット](https://hb.afl.rakuten.co.jp/hgc/g00pvfxm.p2w40d2c.g00pvfxm.p2w417c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcleansui%2Fcbc03w2--2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcleansui%2Fi%2F10000658%2F&rafcid=wsc_i_is_eba6f22c-fbb8-45a0-b880-b4616efeee39) | 5,984円 | 4個セット | 約1,496円 | 蛇口直結型用 | クリンスイCBシリーズの人 |
 | [東レ トレビーノ カセッティ 高除去 3個入](https://hb.afl.rakuten.co.jp/hgc/g00r136m.p2w40bcb.g00r136m.p2w41b76/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4960685896892%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11233755%2F&rafcid=wsc_i_is_eba6f22c-fbb8-45a0-b880-b4616efeee39) | 6,980円 | 3個入 | 約2,327円 | 蛇口直結型用 | 除去性能を重視する人 |
 | [パナソニック TK-AS30C1](https://hb.afl.rakuten.co.jp/hgc/g00t3jpm.p2w40126.g00t3jpm.p2w4182c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F5724195018%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10158213%2F&rafcid=wsc_i_is_eba6f22c-fbb8-45a0-b880-b4616efeee39) | 6,160円 | 交換カートリッジ | 商品ページ参照 | アルカリイオン製水器用 | パナソニック機種の人 |
@@ -83,11 +83,11 @@ keywordAlt: [カートリッジ]
 
 ## 交換用カートリッジ4つ：1個あたり1,079円〜2,327円
 
-### ブリタ マクストラプロ ピュアパフォーマンス 8個セット（8,630円・評価4.78）
+### ブリタ マクストラプロ ピュアパフォーマンス 8個セット（8,630円・評価4.78／レビュー27,258件）
 
 ブリタ公式ショップの、ポット型用カートリッジ8個セットです。**1個あたり約1,079円と、今回のカートリッジ4つの中でもっとも安い**のが強みです。4週間ごとの交換なら約7か月分なので、ブリタを長く使う前提なら補充の手間もコストも抑えられます。
 
-**レビュー27,258件は今回の6商品で最多**です。
+公式ショップの訳アリ品で、外箱に凹みや汚れがあるかもしれない代わりに安くなっています。未開封で、品質に問題はないと表示されています。
 
 注意点は、交換が4週間ごとなので、1個が安くても年間では13個要ることです。年間のカートリッジ代は約14,024円で、3か月ごとのクリンスイより高くなります。
 
@@ -172,7 +172,7 @@ A. 浄水は塩素が除去されているため、水道水より傷みやす�
 
 タイプ別に整理すると、こうなります。
 
-- **これから始める・取り付けたくないなら** → [ブリタ リクエリ ポット型](https://hb.afl.rakuten.co.jp/hgc/g00tbsum.p2w40a5a.g00tbsum.p2w4155f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrita%2Fliquelli-2c%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbrita%2Fi%2F10000051%2F&rafcid=wsc_i_is_eba6f22c-fbb8-45a0-b880-b4616efeee39)（4,191円・レビュー最多）
+- **これから始める・取り付けたくないなら** → [ブリタ リクエリ ポット型](https://hb.afl.rakuten.co.jp/hgc/g00tbsum.p2w40a5a.g00tbsum.p2w4155f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrita%2Fliquelli-2c%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbrita%2Fi%2F10000051%2F&rafcid=wsc_i_is_eba6f22c-fbb8-45a0-b880-b4616efeee39)（4,191円）
 - **料理にも使う・安く始めるなら** → [クリンスイ CB073W-WT](https://hb.afl.rakuten.co.jp/hgc/g00pvfxm.p2w40d2c.g00pvfxm.p2w417c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcleansui%2Fproduct_wakeari45%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcleansui%2Fi%2F10000271%2F&rafcid=wsc_i_is_eba6f22c-fbb8-45a0-b880-b4616efeee39)（3,630円・蛇口直結型）
 - **すでに使っていて交換だけしたいなら** → 手持ちの本体に合うカートリッジ（クリンスイCBシリーズなら[CBC03 4個セット](https://hb.afl.rakuten.co.jp/hgc/g00pvfxm.p2w40d2c.g00pvfxm.p2w417c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcleansui%2Fcbc03w2--2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcleansui%2Fi%2F10000658%2F&rafcid=wsc_i_is_eba6f22c-fbb8-45a0-b880-b4616efeee39)）
 
