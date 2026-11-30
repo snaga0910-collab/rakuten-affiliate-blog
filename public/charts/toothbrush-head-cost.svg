@@ -20,31 +20,31 @@
   <text x="0" y="71" class="lbl">ソニッケアー ダイヤモン</text>
   <rect x="178" y="58" width="476" height="22" rx="4" class="track"/>
   
-  <rect x="178" y="58" width="43.409480812641085" height="22" rx="4" class="bar hi"/>
-  <text x="231.40948081264108" y="74" class="val valhi">202円</text>
-  <text x="0" y="111" class="lbl">ブラウン オーラルB E</text>
+  <rect x="178" y="58" width="46.9550135501355" height="22" rx="4" class="bar hi"/>
+  <text x="234.9550135501355" y="74" class="val valhi">182円</text>
+  <text x="0" y="111" class="lbl">パナソニック ドルツ …</text>
   <rect x="178" y="98" width="476" height="22" rx="4" class="track"/>
   
-  <rect x="178" y="98" width="91.9765237020316" height="22" rx="4" class="bar"/>
-  <text x="279.9765237020316" y="114" class="val">428円</text>
-  <text x="0" y="151" class="lbl">パナソニック ドルツ …</text>
+  <rect x="178" y="98" width="116.09756097560975" height="22" rx="4" class="bar"/>
+  <text x="304.0975609756098" y="114" class="val">450円</text>
+  <text x="0" y="151" class="lbl">ブラウン オーラルB E</text>
   <rect x="178" y="138" width="476" height="22" rx="4" class="track"/>
   
-  <rect x="178" y="138" width="96.70428893905192" height="22" rx="4" class="bar"/>
-  <text x="284.70428893905193" y="154" class="val">450円</text>
+  <rect x="178" y="138" width="118.16151761517615" height="22" rx="4" class="bar"/>
+  <text x="306.16151761517614" y="154" class="val">458円</text>
   <text x="0" y="191" class="lbl">ブラウン オーラルB マ</text>
   <rect x="178" y="178" width="476" height="22" rx="4" class="track"/>
   
-  <rect x="178" y="178" width="263.25056433408577" height="22" rx="4" class="bar"/>
-  <text x="451.25056433408577" y="194" class="val">1225円</text>
+  <rect x="178" y="178" width="316.04336043360433" height="22" rx="4" class="bar"/>
+  <text x="504.04336043360433" y="194" class="val">1225円</text>
   <text x="0" y="231" class="lbl">ブラウン オーラルB や</text>
   <rect x="178" y="218" width="476" height="22" rx="4" class="track"/>
   
-  <rect x="178" y="218" width="263.25056433408577" height="22" rx="4" class="bar"/>
-  <text x="451.25056433408577" y="234" class="val">1225円</text>
-  <text x="0" y="271" class="lbl">ソニッケアー A3 プレ</text>
+  <rect x="178" y="218" width="316.04336043360433" height="22" rx="4" class="bar"/>
+  <text x="504.04336043360433" y="234" class="val">1225円</text>
+  <text x="0" y="271" class="lbl">ソニッケアー W2 ホワ</text>
   <rect x="178" y="258" width="476" height="22" rx="4" class="track"/>
   
   <rect x="178" y="258" width="476" height="22" rx="4" class="bar"/>
-  <text x="664" y="274" class="val">2215円</text>
+  <text x="664" y="274" class="val">1845円</text>
 </svg>
