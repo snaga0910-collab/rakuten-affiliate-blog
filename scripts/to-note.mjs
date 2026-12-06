@@ -150,7 +150,11 @@ let adFound = false;
  * note 側では太字は装飾にすぎないので、記法ごと外して確実性を取る。
  */
 function stripBold(line) {
-  return line.replace(/\*\*(.+?)\*\*/g, "$1");
+  // ブログ側は「**〜。** 次の文」と半角スペースを置かないと太字にならないが、
+  // 太字を外した note では「〜。 次の文」と余計な空白に見えるので、句読点の後なら消す。
+  return line.replace(/\*\*(.+?)\*\*( )?/g, (_, text, space) =>
+    space && /[。、！？」』）]$/.test(text) ? text : text + (space ?? ""),
+  );
 }
 
 /** リンク記法を「テキスト＋生URL」に展開する。
